@@ -4,7 +4,7 @@
 
 The _PhoneGap Desktop App_ is a pre-release of our upcoming OS X and Windows application. It's an excellent alternative to the [PhoneGap CLI](phonegap-cli) because it offers a user interface and does not require dependencies such as [node.js](http://nodejs.org).
 
-Please keep in mind that this is a pre-release. If you experience issues, we'd greatly appreciate a short and sweet [bug report](#report-issue).
+Please keep in mind that this is a pre-release. If you experience issues, we'd greatly appreciate a short and sweet [bug report](#report-an-issue).
 
 ## Usage
 
@@ -19,4 +19,4 @@ Please keep in mind that this is a pre-release. If you experience issues, we'd g
 - Edit app code
 - View refresh
 
-## Report issues
+## Report an Issue
