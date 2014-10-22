@@ -77,7 +77,7 @@ You can now go back to the edit and reload workflow that we learned about in the
 
 ## Report an Issue
 
-If you've reached this section of the _PhoneGap Desktop App_, then you'll likely found a bug. We're excited to offer you the _PhoneGap Desktop App_ preview and we know there are plenty of issues. This is an opportunity for you to help us improve the app and leave your own personal mark within the application!
+If you've reached this section of the _PhoneGap Desktop App_, then you've likely found a bug. We're excited to offer you the _PhoneGap Desktop App_ preview and we know there are plenty of issues. This is an opportunity for you to help us improve the app and leave your own personal mark within the application!
 
 Please submit a brief issue to [hermwong/phonegap-gui/issues](https://github.com/hermwong/phonegap-gui/issues). If possible, please provide a brief outline of how to re-create the bug!
 
