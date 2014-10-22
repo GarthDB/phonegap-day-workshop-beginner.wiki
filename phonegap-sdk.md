@@ -92,3 +92,7 @@ PhoneGap Desktop app, you can immediately start developing without installing
 SDKs or compiling code.
 
 You can read more about the PhoneGap Developer App at http://app.phonegap.com/
+
+## PhoneGap Build
+
+TODO
