@@ -1,4 +1,4 @@
-# What are Hybrid Apps
+# What are Hybrid Apps?
 
 > Hybrid apps are a fusion of native and web technology.
 
