@@ -1,5 +1,7 @@
 # PhoneGap Desktop App
 
+> http://github.com/hermwong/phonegap-gui
+
 ## Overview
 
 The _PhoneGap Desktop App_ is a pre-release of our upcoming OS X and Windows application. It's an excellent alternative to the [PhoneGap CLI](phonegap-cli) because it offers a user interface and does not require dependencies such as [node.js](http://nodejs.org).
