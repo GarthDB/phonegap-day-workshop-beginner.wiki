@@ -1,16 +1,16 @@
 # PhoneGap Essentials: Beginner
 
-## Table of Contents
+## Outline
 
-- [What are Hybrid Apps?](hybrid-apps)
-- [What is PhoneGap?](phonegap)
-- [What is Cordova?](cordova)
-- [PhoneGap SDK](phonegap-sdk)
-- [PhoneGap CLI](phonegap-cli)
-- [PhoneGap Developer App](phonegap-developer-app)
-- [PhoneGap Desktop App](phonegap-desktop-app)
-- [PhoneGap Build](phonegap-build)
-- [Plugins](plugins)
-- [Project Hooks](hooks)
-- [Debugging an App](debugging)
-- [PhoneGap Enterprise](phonegap-enterprise)
+1. [What are Hybrid Apps?](hybrid-apps)
+1. [What is PhoneGap?](phonegap)
+1. [What is Cordova?](cordova)
+1. [PhoneGap SDK](phonegap-sdk)
+1. [PhoneGap CLI](phonegap-cli)
+1. [PhoneGap Developer App](phonegap-developer-app)
+1. [PhoneGap Desktop App](phonegap-desktop-app)
+1. [PhoneGap Build](phonegap-build)
+1. [Plugins](plugins)
+1. [Project Hooks](hooks)
+1. [Debugging an App](debugging)
+1. [PhoneGap Enterprise](phonegap-enterprise)
