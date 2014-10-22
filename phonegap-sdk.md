@@ -1,0 +1,94 @@
+# PhoneGap SDK
+
+> http://phonegap.com/
+
+While PhoneGap does not have a formal SDK, you can consider the following four
+components to make up the developer environment.
+
+## Project Structure
+
+PhoneGap projects are Apache Cordova projects. You may be disappointed to hear
+that, but it's a trust me when I say that's a feature not a bug. In the very
+beginning, PhoneGap made the decision to consume Apache Cordova, contribute
+as much as possible back into Apache Cordova, and take on the tasks that
+Apache Cordova could not.
+
+```
+my-app/
+|____ hooks/
+|____ platforms/
+|____ plugins/
+|____ www/
+|____ .cordova/
+```
+
+__my-app/__
+
+This is the name of your PhoneGap project. It's usually created from running:
+
+   $ phonegap create my-app
+
+__my-app/hooks/__
+
+Inspired by Git hooks, this is a directory where you can write custom scripts
+to be invoked before or after a PhoneGap CLI command.
+
+__my-app/platforms/__
+
+Home to each native platform's project files. When you add iOS as a platform,
+you will see `my-app/platforms/ios` and likewise Android will produce
+`my-app/platforms/android`.
+
+An often debated topic is whether to check the native platforms into version
+control. Ulimately, Apache Cordova wants to treat the native projects as
+build artifacts, but that vision hasn't arrived yet. My recommendation is to
+add the native projects to version control, but ignore the `www/` within
+each native project. The [phonegap/phonegap-app-developer](https://github.com/phonegap/phonegap-app-developer/blob/master/.gitignore)
+has a great `.gitignore` file that defines these file paths.
+
+__my-app/plugins/__
+
+Each installed PhoneGap plugin will be added to this directory and then installed
+to each native platform project. When you add a new platform, it will immediately
+have the plugins installed using this directory as the source.
+
+__my-app/www/__
+
+Home to your thick-client web app that will be compiled into the hybrid app.
+At the very least, you should have an `index.html` and `config.xml` file.
+
+_Note:_ Apache Cordova has moved the `my-app/www/config.xml` to `my-app/config.xml`, but PhoneGap has not yet adopted this convention. Both approaches are supported
+by Apache Cordova.
+
+__my-app/.cordova/__
+
+Apache Cordova configuration information is stored in this directory. Apache
+Cordova is starting to phase this directory out and soon PhoneGap will also
+remove it.
+
+## PhoneGap CLI
+
+The PhoneGap Command-line Interface (CLI) is a command-line tool for Windows,
+OS X, and Linux that allows you to create, build, and install PhoneGap apps.
+It's the main tool used to develop PhoneGap applications and can be integrated
+into your own buildchain, such as Grunt, Gulp, Make, Rake, or Ant.
+
+## PhoneGap Desktop App
+
+Everyone does not love the command-line. The PhoneGap Desktop App (or often
+called PhoneGap GUI) is a graphical user interface version of the PhoneGap
+CLI.
+
+That sounds great and all, but it's a young project that is still in pre-release.
+You can expect bugs, lacking features, and more bugs. Regardless, it's a nice
+change from the dark world of the command-line and you should give it a shot!
+
+## PhoneGap Developer App
+
+As the latest addition to the PhoneGap family, the PhoneGap Developer App is
+an Android, iOS, and Windows Phone application that enables on-device prototyping
+of your PhoneGap apps. By pairing the application with your PhoneGap CLI or
+PhoneGap Desktop app, you can immediately start developing without installing
+SDKs or compiling code.
+
+You can read more about the PhoneGap Developer App at http://app.phonegap.com/
