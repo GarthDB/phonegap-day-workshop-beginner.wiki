@@ -22,7 +22,7 @@ _Warning: you will need an Android device to easily install apps from _PhoneGap 
 ## Create and Build a Project
 
 1. Click the _Upload a .zip file_ button.
-1. Select your downloaded [phonegap-app-pgday](#TODO) app.
+1. Select your downloaded [phonegap-app-pgday](https://github.com/mwbrooks/phonegap-day-workshop-beginner/releases/download/1.0.0/phonegap-app-pgday.zip) app.
 
     <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-build-1.png" height="350px" />
 1. Wait for the upload to complete.
