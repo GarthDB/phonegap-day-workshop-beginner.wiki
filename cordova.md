@@ -2,12 +2,12 @@
 
 > Cordova is the engine that powers PhoneGap.
 
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/cordova.png" height="200px" />
+
 ## Table of Contents
 
 1. [History](#history)
 1. [Compatibility](#compatibility)
-
-<img src="http://static.michaelbrooks.ca/phonegap-workshop/cordova.png" height="200px" />
 
 Apache Cordova is the engine that powers PhoneGap. Similar to how Webkit is the engine that powers Safari, Linux is the kernel that powers Android, and Unreal is the engine that powers popular video games.
 
