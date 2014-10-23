@@ -4,6 +4,16 @@
 
 <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-developer-app.png" height="350px" />
 
+## Table of Contents
+
+1. [Overview](#overview)
+1. [Limitations](#limitations)
+1. [Install](#install)
+1. [Usage](#usage)
+1. [Workflow](#workflow)
+1. [Try it Out](#try-it-out)
+1. [Try Another App](#try-another-app)
+
 ## Overview
 
 The PhoneGap Developer App allows to develop locally and instantly preview
