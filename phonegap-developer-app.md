@@ -26,24 +26,25 @@ compiled and signed in order to submit to the app stores.
 Second, it does not support Remote Web Inspector debugging, although this is a
 planned feature.
 
-Third, it is does not support third-party plugins, although this is also on our
+Third, it does not support third-party plugins, although this is also on our
 roadmap.
 
 ## Install
 
-Works on Android, iOS, and Windows Phone 8.
+1. Grab your device (phone or tablet).
+1. Open your _AppStore_, _Play Store_, or _Windows Store_.
+1. Install the _PhoneGap Developer App_.
 
-Head on over to your app store and search for _PhoneGap Developer App_.
+It works on Android, iOS, and Windows Phone 8 phones and tablets.
 
 ## Usage
 
-The PhoneGap Developer App is paired with the PhoneGap CLI to _serve_ a project.
-When the PhoneGap Developer App is connected to the PhoneGap CLI, you will
-immediately see your app on the device!
+The idea is simple: pair the _PhoneGap CLI_ with the _PhoneGap Developer App_.
 
 ### On your computer
 
-1. Open your terminal to your PhoneGap project.
+1. Open your terminal.
+1. Navigate to the `my-app` project [that you created](phonegap-cli#2-create-a-project).
 2. Serve your project to your device.
 
 ```
