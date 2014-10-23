@@ -17,12 +17,21 @@ _Warning: you will need an Android device to easily install apps from _PhoneGap 
 1. Select the _Free plan_.
 1. Sign-in with or Register an Adobe ID.
 
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-build.png" height="350px" />
+
 ## Create and Build a Project
 
 1. Click the _Upload a .zip file_ button.
 1. Select your downloaded [phonegap-app-pgday](#TODO) app.
+
+    <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-build-1.png" height="350px" />
 1. Wait for the upload to complete.
 1. Click the _Ready to build_ button.
+
+    <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-build-2.png" height="350px" />
+1. Wait for the builds to finish.
+
+    <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-build-3.png" height="350px" />
 
 _iOS will immediately fail. This happens because you have not provided an iOS provisioning profile and signing key. In order to provide these details, you would need a paid Apple Developer account._
 
