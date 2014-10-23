@@ -17,11 +17,11 @@ Native applications are created for a specific platform, such as iOS, Android, o
 
 __Native applications have their advantages.__
 
-Native applications have their advantages. Since native apps are built with the recommended tools, they can match the standard application look and feel, such as buttons and toolbars. They also performance well because they are written with the native language and compiled into an optimized code.
+Native applications have their advantages. Since native apps are built with the recommended tools, they can match the standard application look and feel, such as buttons and toolbars. They also perform well because they are written with the native language and compiled into an optimized code.
 
 __Native applications are not without their disadvantages.__
 
-Native applications are not without their disadvantages. For developers, it's time consuming to learn each platform environment: SDK, tooling, and languages. When a developer needs to create the same app on multiple platforms, they must learn each platform environment before recreating the same app. This would be like creating the same picture with as a pencil sketch, painting, and water colour.
+Native applications are not without their disadvantages. For developers, it's time consuming to learn each platform environment: SDK, tooling, and languages. When a developer needs to create the same app on multiple platforms, they must learn each platform environment before recreating the same app. Few people enjoy doing the same thing three times!
 
 ## Web Applications
 
@@ -31,7 +31,7 @@ Web applications are created with standard web technologies, such as HTML, CSS, 
 
 __Web applications have their advantages.__
 
-Web applications have their own advantages. Most developers understand web technologies and can write the web apps, so these is less learning involved. Additionally, web applications work on all platforms, regardless of whether you are accessing it from Windows, OS X, Linux, mobile, or a tablet.
+Web applications have their own advantages. Most developers understand web technologies and can write web apps, so there is low learning curve. Additionally, web applications work on all platforms, regardless of whether you are accessing it from Windows, OS X, Linux, mobile, or a tablet.
 
 __Web applications are not without disadvantages.__
 
@@ -41,7 +41,11 @@ Web applications are not without their own disadvantages. They do not perform as
 
 Hybrid Applications marry the worlds of native and web.
 
+__A hybrid application is a native application.__
+
 A hybrid application is a native application. It's built with the platform's SDK, tooling, and programming language. This allows a hybrid app to access the native features, such as the file system and push notifications.
+
+__A hybrid application is a web application.__
 
 A hybrid application is also a web application. The actual app is still written with web technology. However, unlike a web application that is hosted on a server, a hybrid application will bundle the HTML, JavaScript, and CSS files into the native app. You can still access the web, but it's not required. This is accomplished by compiling a window-less browser into the native application. When the application is opened, the window-less browser immediately displays your web application.
 
