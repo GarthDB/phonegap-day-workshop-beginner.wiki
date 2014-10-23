@@ -70,6 +70,8 @@ OS X, and Linux that allows you to create, build, and install PhoneGap apps.
 It's the main tool used to develop PhoneGap applications and can be integrated
 into your own build-chain, such as Grunt, Gulp, Make, Rake, or Ant.
 
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-cli.png" height="350px" />
+
 ## 3. PhoneGap Desktop App
 
 Everyone does not love the command-line. The PhoneGap Desktop App (or often
@@ -79,6 +81,8 @@ CLI.
 That sounds great and all, but it's a young project that is still in pre-release.
 You can expect bugs, lacking features, and more bugs. Regardless, it's a nice
 change from the dark world of the command-line and you should give it a shot!
+
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui.png" height="350px" />
 
 ## 4. PhoneGap Developer App
 
@@ -90,6 +94,10 @@ SDKs or compiling code.
 
 You can read more about the PhoneGap Developer App at http://app.phonegap.com/
 
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-developer-app.png" height="350px" />
+
 ## 5. PhoneGap Build
 
 Best thought of as the compiler in the cloud, PhoneGap Build will bundle your web project into installable and code-signed iOS, Android, and Windows Phone projects.
+
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-build.png" height="350px" />
