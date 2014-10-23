@@ -58,7 +58,7 @@ Putting all of those commands together, it would look like:
 $ cd path/to/my-app
 $ phonegap serve
 [phonegap] starting app server...
-[phonegap] listening on x.x.x.x:3000
+[phonegap] listening on 10.0.1.3:3000
 [phonegap]
 [phonegap] ctrl-c to stop the server
 ```
@@ -66,31 +66,34 @@ $ phonegap serve
 ### On your device
 
 1. Open the _PhoneGap_ app.
-2. Enter the IP address displayed on your terminal (e.g. `10.0.1.3:3000`).
+1. Enter the IP address displayed on your terminal (e.g. `10.0.1.3:3000`).
 
 ## Workflow
 
 The workflow is quite natural. As you change files in `my-app/www`, your device
 will instantly update with the latest changes.
 
-_Three-finger_ tap the screen to force an update.
+You can navigate with two hidden gestures:
 
-_Four-finger_ tap the screen to navigate back to the home screen.
+- _Three-finger_ tap the screen to force an update.
+- _Four-finger_ tap the screen to navigate back to the home screen.
 
 ## Try it out
 
-Go ahead and try editing the file `my-app/www/index.html`!
+1. Open `my-app/www/index.html` in your favourite text editor
 
-change:
+2. Change:
 
-```
+```html
 <h1>PhoneGap</h1>
 ```
 
-to:
+To:
 
-```
-<h1>Winning!</h1>
+```html
+<h1>PhoneGap Workshop</h1>
 ```
 
-After saving, you should immediately see your device update.
+3. Save the file
+
+4. Watch your device immediately update.
