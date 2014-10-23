@@ -45,11 +45,22 @@ The idea is simple: pair the _PhoneGap CLI_ with the _PhoneGap Developer App_.
 
 1. Open your terminal.
 1. Navigate to the `my-app` project [that you created](phonegap-cli#2-create-a-project).
-2. Serve your project to your device.
 
-```
-$ cd ~/path/to/my-app
+        $ cd path/to/my-app/
+
+1. Run the server command to start a local web server:
+
+        $ phonegap serve
+
+Putting all of those commands together, it would look like:
+
+```bash
+$ cd path/to/my-app
 $ phonegap serve
+[phonegap] starting app server...
+[phonegap] listening on x.x.x.x:3000
+[phonegap]
+[phonegap] ctrl-c to stop the server
 ```
 
 ### On your device
