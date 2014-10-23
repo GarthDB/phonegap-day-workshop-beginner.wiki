@@ -70,6 +70,8 @@ $ phonegap serve
 1. Open the _PhoneGap_ app.
 1. Enter the IP address displayed on your terminal (e.g. `10.0.1.3:3000`).
 
+<img src="http://forms.phonegap.com/uploads/blog/2014-04/phonegap-developer-app-pairing.png" height="350px" />
+
 ## Workflow
 
 The workflow is quite natural. As you change files in `my-app/www`, your device
@@ -101,6 +103,8 @@ To:
 4. Watch your device immediately update.
 
 5. When you're done, remember to stop the server with `CTRL+C`.
+
+<img src="http://forms.phonegap.com/uploads/blog/2014-04/phonegap-app-developer-workflow-v2.gif" height="350px" />
 
 ## Try Another App
 
