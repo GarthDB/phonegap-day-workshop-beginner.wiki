@@ -6,7 +6,9 @@ PhoneGap hooks allow you to run custom scripts before and/or after almost any co
 
 ## Usage
 
-You can read the full usage details in the `phonegap-app-pgday/hooks/README.md` file.
+You can read the full usage details in:
+
+    phonegap-app-pgday/hooks/README.md
 
 ## Example
 
