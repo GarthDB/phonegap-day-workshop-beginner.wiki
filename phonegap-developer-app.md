@@ -13,6 +13,7 @@
 1. [Workflow](#workflow)
 1. [Try it out](#try-it-out)
 1. [Try Another App](#try-another-app)
+1. [Hosted App](#hosted-app)
 
 ## Overview
 
@@ -127,3 +128,9 @@ Now that you've got the _Hello World_ up and running, let's imagine that you wan
 1. And preview the app! You can type `b` in the search to filter the people.
 
 _Note: If you receive the error `[error] listen EADDRINUSE` then you already have a server running. Open your terminal and press the key combination `CTRL+C` to stop the server._
+
+## Hosted App
+
+If you're having trouble running the CLI, then try connecting your app to:
+
+http://phonegap-workshop.herokuapp.com
