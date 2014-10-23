@@ -2,6 +2,14 @@
 
 > http://phonegap.com/
 
+## Table of Contents
+
+1. [The Project](#1-the-project)
+1. [PhoneGap CLI](#2-phonegap-cli)
+1. [PhoneGap Desktop App](#3-phonegap-desktop-app)
+1. [PhoneGap Developer App](#4-phonegap-developer-app)
+1. [PhoneGap Build](#5-phonegap-build)
+
 While PhoneGap does not have a formal SDK, you can consider the following five
 components to make up the developer environment.
 
