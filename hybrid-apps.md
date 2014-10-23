@@ -2,18 +2,18 @@
 
 > Hybrid apps are a fusion of native and web technology.
 
+## Table of Contents
+
+1. [Native Applications](#native-applications)
+1. [Web Applications](#web-applications)
+1. [Hybrid Applications](#hybrid-applications)
+
 Hybrid apps are a combination of two different technologies:
 
 - Native platforms
 - Web platform
 
 In order to understand how hybrid apps work and why they can be a good choice for developers, it's helpful to first understand these two platforms.
-
-## Table of Contents
-
-1. [Native Applications](#native-applications)
-1. [Web Applications](#web-applications)
-1. [Hybrid Applications](#hybrid-applications)
 
 ## Native Applications
 
