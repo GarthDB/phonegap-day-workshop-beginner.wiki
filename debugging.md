@@ -2,6 +2,11 @@
 
 > Web Inspector all the way!
 
+## Table of Contents
+
+1. [Remote Web Inspector](#remote-web-inspector)
+1. [Weinre](#weinre)
+
 There are two popular techniques used to debug an application.
 
 ## Remote Web Inspector
