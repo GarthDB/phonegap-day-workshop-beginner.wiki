@@ -8,53 +8,39 @@ The PhoneGap Command-line Interface (CLI) is a command-line tool for Windows,
 OS X, and Linux. It allows you to create, build, and install PhoneGap apps for
 each of the supported platforms.
 
-- PhoneGap vs Cordova CLI
-
 ## Install
 
 ### OS X
 
-Install [node.js](http://nodejs.org) onto your system.
+1. [Install node.js](http://nodejs.org).
+1. Open _Terminal.app_ or _[iTerm2](http://iterm2.com/)_.
+  - _Tip: use Spotlight in find the app._
+1. Install PhoneGap with the following command:
 
-Open your Terminal (_Terminal.app_ or _[iTerm2](http://iterm2.com/)_).
-
-Install PhoneGap with the following command:
-
-```
-$ sudo npm install -g phonegap
-```
+        $ sudo npm install -g phonegap
 
 _Users who installed node.js into their user directory can discard `sudo`. You
 know who you are. If you aren't sure, then you probably need sudo._
 
 ### Windows
 
-Install [node.js](http://nodejs.org) onto your system.
+1. [Install node.js](http://nodejs.org).
+1. Install Git (I recommend [msysGit](http://msysgit.github.io/))
+1. Open _Command Prompt for node.js_ or _Git Bash_.
+1. Install PhoneGap with the following command:
 
-Install Git (I'd recommend [msysGit](http://msysgit.github.io/))
-
-Open the terminal _Command Prompt for node.js_ or _Git Bash_.
-
-Install PhoneGap with the following command:
-
-```
-$ npm install -g phonegap
-```
+        $ npm install -g phonegap
 
 ### Linux
 
-Install [node.js](http://nodejs.org) onto your system.
+1. [Install node.js](http://nodejs.org).
+1. Open your favourite terminal.
+1. Install PhoneGap with the following command:
 
-Open your favourite terminal.
-
-Install PhoneGap with the following command:
-
-```
-$ npm install -g phonegap
-```
+        $ npm install -g phonegap
 
 _Depending on how your package manager installed node.js, you may need to add
-sudo. You'll know because you'll receive an access denied error._
+`sudo`. You'll know because you'll receive an access denied error._
 
 ## Usage
 
@@ -63,11 +49,9 @@ The PhoneGap CLI is used similar to other command-line tools.
 While the PhoneGap CLI inherits from the Apache Cordova CLI, it does use
 different commands. This is annoying and will be changing very soon!
 
-### Help
+### 1. Help
 
-The good news is that the PhoneGap CLI is very helpful. You can add help to
-any command, and it will display an informative description of the command
-and how to use it.
+The PhoneGap CLI is very helpful. You can add help to any command to learn how to use it.
 
 Let's look at an example:
 
@@ -77,7 +61,7 @@ $ phonegap --help
 $ phonegap -h
 ```
 
-Display:
+All display:
 
 ```
 Usage: phonegap [options] [commands]
@@ -86,35 +70,7 @@ Description:
 
   PhoneGap command-line tool.
 
-Commands:
-
-  create <path>        create a phonegap project
-  serve                serve a phonegap project
-  build <platform>     build the project for a specific platform
-  install <platform>   install the project on for a specific platform
-  run <platform>       build and install the project for a specific platform
-  local [command]      development on local system
-  remote [command]     development in cloud with phonegap/build
-  platform [command]   update a platform version
-  plugin [command]     add, remove, and list plugins
-  help [command]       output usage information
-  version              output version number
-
-Options:
-
-  -d, --verbose        allow verbose output
-  -v, --version        output version number
-  -h, --help           output usage information
-
-Platforms:
-
-  keyword            | local environment   | remote environment
-  -------------------|---------------------|-------------------
-  android            | Yes                 | Yes
-  blackberry         | Yes                 | No
-  firefoxos          | Yes                 | No
-  ios                | Yes                 | Yes
-  wp8                | Yes                 | Yes
+...
 
 Examples:
 
@@ -124,6 +80,8 @@ Examples:
   $ phonegap remote build android
 ```
 
+And likewise to learn about `create`:
+
 ```
 $ phonegap help create
 $ phonegap create help
@@ -131,7 +89,7 @@ $ phonegap create --help
 $ phonegap create -h
 ```
 
-Display:
+All display:
 
 ```
 Usage: phonegap create [options] <path> [id [name]]
@@ -158,21 +116,21 @@ Examples:
 
 The only help that help doesn't provide is about help. Yep.
 
-### Create a Project
+### 2. Create a Project
 
-By running `$ phonegap help` we can see that `$ phonegap create` is used
-to creat a new project.
+1. Type `$ phonegap help` to find the command to create a project.
+  - _You'll notice that `$ phonegap create` is the command.
+1. Type `$ phonegap help create` to learn how to create a project.
+1. Type `$ phonegap create my-app` to create a new project called _My App_.
+1. Type `$ cd my-app/` to change into that app's directory.
 
-By running `$ phonegap create help` we can see that `$ phonegap create path/to/my-app` is the format to use.
-
-So, let's create a new project!
+Putting all of the command together, it would look like:
 
 ```
-# before running this command, change into a directory
-# where you typically store development projects
-
+$ phonegap help
+$ phonegap help create
 $ phonegap create my-app
 $ cd my-app/
 ```
 
-Congratulations! You've created your first project!
+Congratulations! You've created your first PhoneGap project!
