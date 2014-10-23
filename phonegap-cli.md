@@ -6,7 +6,10 @@
 
 The PhoneGap Command-line Interface (CLI) is a command-line tool for Windows,
 OS X, and Linux. It allows you to create, build, and install PhoneGap apps for
-each of the supported platforms.
+each of the supported platforms. It can also utilize PhoneGap Build for those who
+don't have their local SDK setup!
+
+For this workshop, we wouldn't be diving deep into the CLI. So, let's start off by installing it and creating our first project!
 
 ## Install
 
