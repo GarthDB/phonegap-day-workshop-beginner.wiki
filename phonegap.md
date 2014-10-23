@@ -2,6 +2,8 @@
 
 > PhoneGap is a hybrid app on steroids.
 
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap.png" height="200px" />
+
 PhoneGap is an open source framework for building [hybrid apps](hybrid-apps) that work on iOS, Android, and Windows Phone.
 
 ## Browser and Beyond
