@@ -11,6 +11,8 @@ In order to understand how hybrid apps work and why they can be a good choice fo
 
 ## Native Applications
 
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/native-app.png" height="350px" />
+
 __Native applications are created for a specific platform.__
 
 Native applications are created for a specific platform, such as iOS, Android, or Windows Phone. Each platform offers their own platform SDK, tooling, and programming languages. For example, iOS offers the Xcode SDK and the Objective-C programming language; Android offers the Eclipse SDK and Java programming language; and Windows Phone offers the Visual Studio SDK and .NET programming languages.
@@ -24,6 +26,8 @@ __Native applications are not without their disadvantages.__
 Native applications are not without their disadvantages. For developers, it's time consuming to learn each platform environment: SDK, tooling, and languages. When a developer needs to create the same app on multiple platforms, they must learn each platform environment before recreating the same app. Few people enjoy doing the same thing three times!
 
 ## Web Applications
+
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/web-app.png" height="350px" />
 
 __Web applications are created with standard web technologies.__
 
