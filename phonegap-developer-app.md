@@ -5,15 +5,15 @@
 ## Overview
 
 The PhoneGap Developer App allows to develop locally and instantly preview
-your app on your device. It's often called _on-device prototyping_.
+your app on your device. This is often called _on-device prototyping_.
 
 Before the PhoneGap Developer App existed, you had to compile and install your
 app in order to see your latest changes. This meant you had to install the
-platform's SDKs and either use the simulator or setup your signing keys.
+platforms' SDKs and either use the simulator or setup your signing keys.
 Thankfully, the PhoneGap Developer App removes this distraction and allows
 you to start development immediately!
 
-Oh! It's also an entirely open source project availabled at
+Oh! It's also an entirely open source project available at
 [phonegap/phonegap-app-developer](http://github.com/phonegap/phonegap-app-developer).
 
 ## Limitations
