@@ -82,7 +82,7 @@ That sounds great and all, but it's a young project that is still in pre-release
 You can expect bugs, lacking features, and more bugs. Regardless, it's a nice
 change from the dark world of the command-line and you should give it a shot!
 
-<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui.png" height="350px" />
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-promo.png" height="350px" />
 
 ## 4. PhoneGap Developer App
 
