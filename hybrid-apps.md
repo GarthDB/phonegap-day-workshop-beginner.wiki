@@ -9,6 +9,12 @@ Hybrid apps are a combination of two different technologies:
 
 In order to understand how hybrid apps work and why they can be a good choice for developers, it's helpful to first understand these two platforms.
 
+## Table of Contents
+
+- [Native Applications](#native-applications)
+- [Web Applications](#web-applications)
+- [Hybrid Apps](#hybrid-apps)
+
 ## Native Applications
 
 <img src="http://static.michaelbrooks.ca/phonegap-workshop/native-app.png" height="350px" />
