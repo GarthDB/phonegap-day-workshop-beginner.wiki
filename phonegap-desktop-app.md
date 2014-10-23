@@ -31,6 +31,8 @@ _Unfortunately, there is no Linux build although it is possible. If you're up to
 
 You can now open the application from where you installed it.
 
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-1.png" height="350px" />
+
 ### 5. Open phonegap-app-pgday
 
 1. Click the `+` on the right-panel.
@@ -38,11 +40,14 @@ You can now open the application from where you installed it.
 3. Open the project _phonegap-app-pgday_
   - _Don't have that project? [Follow these steps to download and extract it](phonegap-developer-app#try-another-app)._
 
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-2.png" height="350px" />
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-3.png" height="350px" />
+
 ### 6. Start the Server
 
 The server should start by default. You'll know because the bottom of the app has a green banner with your IP address.
 
-![](green server image)
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-4.png" height="350px" />
 
 If the server has not started, click the arrow (`>`) to the right of your app's name.
 
