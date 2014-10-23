@@ -17,7 +17,7 @@ _Warning: you will need an Android device to easily install apps from _PhoneGap 
 1. Select the _Free plan_.
 1. Sign-in with or Register an Adobe ID.
 
-<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-build.png" height="350px" />
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-build-header.png" height="350px" />
 
 ## Create and Build a Project
 
