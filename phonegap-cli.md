@@ -2,6 +2,13 @@
 
 > http://github.com/phonegap/phonegap-cli
 
+## Table of Contents
+
+1. [Overview](#overview)
+1. [Install](#install)
+1. [Usage](#usage)
+1. [Report a Bug](#report-a-bug)
+
 <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-cli.png" height="350px" />
 
 ## Overview
