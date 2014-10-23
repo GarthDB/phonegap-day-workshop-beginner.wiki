@@ -104,6 +104,8 @@ To:
 
 5. When you're done, remember to stop the server with `CTRL+C`.
 
+![](http://forms.phonegap.com/uploads/blog/2014-04/phonegap-app-developer-workflow-v2.gif)
+
 <img src="http://forms.phonegap.com/uploads/blog/2014-04/phonegap-app-developer-workflow-v2.gif" height="350px" />
 
 ## Try Another App
