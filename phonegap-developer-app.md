@@ -97,3 +97,19 @@ To:
 3. Save the file
 
 4. Watch your device immediately update.
+
+5. When you're done, remember to stop the server with `CTRL+C`.
+
+## Try Another App
+
+Now that you've got the _Hello World_ up and running, let's imagine that you want to collaborate on an application! In this case, we are going to use the application that will be built in the _Advanced_ and _God Mode_ workshops!
+
+1. [Download the phonegap-app-pgday project](#TODO).
+1. Extract the project.
+1. Open your Terminal.
+1. Navigate to the `phonegap-app-pgday` directory.
+1. Type `$ phonegap serve`.
+1. Pair your _PhoneGap Developer App_ with the CLI.
+1. And preview the app! You can type `b` in the search to filter the people.
+
+_Note: If you receive the error `[error] listen EADDRINUSE` then you already have a server running. Open your terminal and press the key combination `CTRL+C` to stop the server._
