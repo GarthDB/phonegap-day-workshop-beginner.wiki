@@ -11,7 +11,7 @@
 1. [Install](#install)
 1. [Usage](#usage)
 1. [Workflow](#workflow)
-1. [Try it Out](#try-it-out)
+1. [Try it out](#try-it-out)
 1. [Try Another App](#try-another-app)
 
 ## Overview
