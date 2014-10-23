@@ -14,4 +14,4 @@ For example, PhoneGap added the geolocation, accelerometer, camera, and the file
 
 ## History
 
-TODO
+Oh boy, where to being?
