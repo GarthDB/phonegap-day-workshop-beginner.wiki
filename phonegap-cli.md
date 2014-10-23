@@ -2,6 +2,8 @@
 
 > http://github.com/phonegap/phonegap-cli
 
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-cli.png" height="350px" />
+
 ## Overview
 
 The PhoneGap Command-line Interface (CLI) is a command-line tool for Windows,
