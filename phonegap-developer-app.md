@@ -108,7 +108,7 @@ To:
 
 Now that you've got the _Hello World_ up and running, let's imagine that you want to collaborate on an application! In this case, we are going to use the application that will be built in the _Advanced_ and _God Mode_ workshops!
 
-1. [Download the phonegap-app-pgday project](#TODO).
+1. [Download the phonegap-app-pgday project](https://github.com/mwbrooks/phonegap-day-workshop-beginner/releases/download/1.0.0/phonegap-app-pgday.zip).
 1. Extract the project.
 1. Open your Terminal.
 1. Navigate to the `phonegap-app-pgday` directory.
