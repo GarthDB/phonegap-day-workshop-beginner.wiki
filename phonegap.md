@@ -15,3 +15,5 @@ For example, PhoneGap added the geolocation, accelerometer, camera, and the file
 ## History
 
 Oh boy, where to being?
+
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-beer.png" height="350px" />
