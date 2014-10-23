@@ -100,4 +100,4 @@ You can read more about the PhoneGap Developer App at http://app.phonegap.com/
 
 Best thought of as the compiler in the cloud, PhoneGap Build will bundle your web project into installable and code-signed iOS, Android, and Windows Phone projects.
 
-<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-build.png" height="350px" />
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-build-header.png" height="350px" />
