@@ -21,65 +21,51 @@ _Unfortunately, there is no Linux build although it is possible. If you're up to
 
 ### 2. Install
 
-1. Extract the download
-2. Install the application on OS X
-  - drag & drop _PhoneGap.app_ to your _Applications_ folder
-3. Install the application on Windows
-  - move _PhoneGap.exe_ anywhere you want
+1. Extract the download.
+2. Install the application on OS X.
+  - drag & drop _PhoneGap.app_ to your _Applications_ folder.
+3. Install the application on Windows.
+  - move _PhoneGap.exe_ anywhere you want.
 
-### 3. Download the Demo App
-
-If you've already downloaded the [phonegap-app-workshop](#), then you can skip this section.
-
-- Download the [phonegap-app-workshop)(#)
-- Extract the download
-
-### 4. Launch the PhoneGap Desktop App
+### 3. Open the PhoneGap Desktop App
 
 You can now open the application from where you installed it.
 
-### 5. Open the Workshop App
+### 5. Open phonegap-app-pgday
 
-- Click the `+` on the right-panel
-- Select _Add existing PhoneGap project..._
-- Open the project _phonegap-app-workshop_
+1. Click the `+` on the right-panel.
+2. Select _Add existing PhoneGap project..._
+3. Open the project _phonegap-app-pgday_
+  - _Don't have that project? [Follow these steps to download and extract it](phonegap-developer-app#try-another-app)._
 
 ### 6. Start the Server
 
-The server should start by default.
+The server should start by default. You'll know because the bottom of the app has a green banner with your IP address.
 
 ![](green server image)
 
-If the server has not started:
+If the server has not started, click the arrow (`>`) to the right of your app's name.
 
-- Click the `>` to the right of your app name
+### 7. Pairing with the PhoneGap Developer App
 
-### 7. Open the PhoneGap Developer App
+- Get your device out.
+- Open the _PhoneGap_ app.
+- Pair your _PhoneGap Developer App_ with the _PhoneGap Desktop App_.
+- And preview the app! You can type `b` in the search to filter the people.
 
-- Get your device out
-- Open the _PhoneGap_ app on your home screen
-
-### 8. Pairing
-
-At this point, the PhoneGap Desktop App is serving your application and the PhoneGap Developer App is ready to connect to the server.
-
-__On your device__
-
-- Type the IP address displayed by the PhoneGap Desktop App
-- Press _Connect_
-
-### 9. Get to Work
+### 8. Get to Work
 
 You can now go back to the edit and reload workflow that we learned about in the [PhoneGap Developer App](phonegap-developer-app) section.
 
-- Open `www/index.html`
-- Edit any content
-- Save the file
-- See the updates appear on your device
+- Open `www/index.html`.
+- Edit any content.
+- Save the file.
+- See the updates appear on your device.
+- Grab a beer, feel good about yourself, and make something awesome!
 
 ## Report an Issue
 
-If you've reached this section of the _PhoneGap Desktop App_, then you've likely found a bug. We're excited to offer you the _PhoneGap Desktop App_ preview and we know there are plenty of issues. This is an opportunity for you to help us improve the app and leave your own personal mark within the application!
+If you've reached this section of the _PhoneGap Desktop App_, then you've likely found a bug. We're excited to show you the _PhoneGap Desktop App_ preview and we know there are plenty of issues. This is an opportunity for you to help us improve the app and leave your own personal mark in the open source world!
 
 Please submit a brief issue to [hermwong/phonegap-gui/issues](https://github.com/hermwong/phonegap-gui/issues). If possible, please provide a brief outline of how to re-create the bug!
 
