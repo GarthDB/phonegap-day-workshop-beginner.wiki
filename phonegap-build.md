@@ -2,6 +2,13 @@
 
 > http://build.phonegap.com/
 
+## Table of Contents
+
+1. [Overview](#overview)
+1. [Sign Up](#sign-up)
+1. [Create and Build a Project](#create-and-build-a-project)
+1. [Install the App](#install-the-app)
+
 ## Overview
 
 _PhoneGap Build_ is a compiler in the cloud. With _PhoneGap Build_, there's no need to install local SDKs in order to create installable binaries.
