@@ -40,8 +40,7 @@ You can now open the application from where you installed it.
 3. Open the project _phonegap-app-pgday_
   - _Don't have that project? [Follow these steps to download and extract it](phonegap-developer-app#try-another-app)._
 
-<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-2.png" height="350px" />
-<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-3.png" height="350px" />
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-2.png" height="350px" /> <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-3.png" height="350px" />
 
 ### 6. Start the Server
 
