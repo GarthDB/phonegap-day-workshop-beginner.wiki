@@ -104,10 +104,6 @@ To:
 
 5. When you're done, remember to stop the server with `CTRL+C`.
 
-![](http://forms.phonegap.com/uploads/blog/2014-04/phonegap-app-developer-workflow-v2.gif)
-
-<img src="http://forms.phonegap.com/uploads/blog/2014-04/phonegap-app-developer-workflow-v2.gif" height="350px" />
-
 ## Try Another App
 
 Now that you've got the _Hello World_ up and running, let's imagine that you want to collaborate on an application! In this case, we are going to use the application that will be built in the _Advanced_ and _God Mode_ workshops!
