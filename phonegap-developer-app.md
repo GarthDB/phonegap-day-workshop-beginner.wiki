@@ -2,6 +2,8 @@
 
 > http://app.phonegap.com/
 
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-developer-app.png" height="350px" />
+
 ## Overview
 
 The PhoneGap Developer App allows to develop locally and instantly preview
