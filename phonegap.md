@@ -2,12 +2,13 @@
 
 > PhoneGap is a hybrid app on steroids.
 
-PhoneGap is a framework for building [hybrid apps](hybrid-apps) that work on iOS, Android, and Windows Phone.
+PhoneGap is an open source framework for building [hybrid apps](hybrid-apps) that work on iOS, Android, and Windows Phone.
 
+## Browser and Beyond
 
-The PhoneGap JavaScript API tries to align with web standards drafts. This API extends the capabilities of the browser, without having the developer write native code. By using the APIs, the developer can offer a richer experience than simple hybrid apps without diving into the native code.
+The power of PhoneGap is in its JavaScript API, which extends the functionality of the browser. By using PhoneGap plugins, you are able to add additional JavaScript functions that tap into the power of the native platform.
 
-PhoneGap also offers a suite of tools to ease development, debugging, and compiling of your hybrid applications.
+For example, PhoneGap added the geolocation, accelerometer, camera, and the file API to hybrid apps before browsers supported them. Today, we are able to add deeper access to the file system, push notifications, and pretty much anything that you can dream up!
 
 ## History
 
