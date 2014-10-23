@@ -12,19 +12,19 @@ PhoneGap projects are Apache Cordova projects.
 You may be disappointed to hear that, but it's a trust me when I say that's a feature not a bug. In the very beginning, PhoneGap made the decision to consume Apache Cordova, contribute as much as possible back into Apache Cordova, and take on the tasks that Apache Cordova could not.
 
 ```
-my-app/
-|____ hooks/
-|____ platforms/
-|____ plugins/
-|____ www/
-|____ .cordova/
+my-app/             # the project called "My App"
+|____ hooks/        # task hooks for power-users
+|____ platforms/    # native platform projects
+|____ plugins/      # your installed plugins
+|____ www/          # your web app
+|____ .cordova/     # deprecated configuration directory
 ```
 
 __my-app/__
 
 This is the name of your PhoneGap project. It's usually created from running:
 
-   $ phonegap create my-app
+    $ phonegap create my-app
 
 __my-app/hooks/__
 
