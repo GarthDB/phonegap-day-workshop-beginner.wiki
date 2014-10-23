@@ -2,6 +2,11 @@
 
 > Task hooks to do almost anything you need.
 
+## Table of Contents
+
+1. [Usage](#usage)
+1. [Example](#example)
+
 PhoneGap hooks allow you to run custom scripts before and/or after almost any command. This can become a powerful way to extend PhoneGap in ways that it does not yet support, such as moving around artifacts or linking into a continuous integration system.
 
 ## Usage
