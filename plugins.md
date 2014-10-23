@@ -2,6 +2,12 @@
 
 > Extending your app.
 
+## Table of Contents
+
+1. [Official Plugins](#official-plugins)
+1. [Third-party Plugins](#third-party-plugins)
+1. [Install, Remove, and List Plugins](#install-remove-and-list-plugins)
+
 PhoneGap plugins allow you to enhance and extend the functionality of your hybrid app. For example, you could add accelerometer, camera, file, or push notification support using plugins.
 
 ## Official Plugins
