@@ -14,8 +14,8 @@ Please keep in mind that this is a pre-release. If you experience issues, we'd g
 
 Download the [latest release](https://github.com/hermwong/phonegap-gui/releases):
 
-- [PhoneGap Desktop for OS X 0.0.9](https://github.com/hermwong/phonegap-gui/releases/download/0.0.9/PhoneGap-Developer-Desktop-0.0.9-mac.zip)
-- [PhoneGap Desktop for Windows 0.0.9](https://github.com/hermwong/phonegap-gui/releases/download/0.0.9/PhoneGap-Developer-Desktop-0.0.9-win.zip)
+- [PhoneGap Desktop for OS X 0.0.10](https://github.com/hermwong/phonegap-gui/releases/download/0.0.10/PhoneGap-Developer-Desktop-0.0.10-mac.zip)
+- [PhoneGap Desktop for Windows 0.0.10](https://github.com/hermwong/phonegap-gui/releases/download/0.0.10/PhoneGap-Developer-Desktop-0.0.10-win.zip)
 
 _Unfortunately, there is no Linux build although it is possible. If you're up to it, you could clone the project and get it up and running!_
 
