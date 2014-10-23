@@ -22,14 +22,14 @@ my-app/             # the project called "My App"
 
 __my-app/__
 
-This is the name of your PhoneGap project. It's usually created from running:
+The name of your PhoneGap project. It's usually created from running:
 
     $ phonegap create my-app
 
 __my-app/hooks/__
 
 Inspired by Git hooks, this is a directory where you can write custom scripts
-to be invoked before or after a PhoneGap CLI command.
+to be invoked before and/or after a PhoneGap CLI command.
 
 __my-app/platforms/__
 
@@ -38,7 +38,7 @@ you will see `my-app/platforms/ios` and likewise Android will produce
 `my-app/platforms/android`.
 
 An often debated topic is whether to check the native platforms into version
-control. Ulimately, Apache Cordova wants to treat the native projects as
+control. Ultimately, Apache Cordova wants to treat the native projects as
 build artifacts, but that vision hasn't arrived yet. My recommendation is to
 add the native projects to version control, but ignore the `www/` within
 each native project. The [phonegap/phonegap-app-developer](https://github.com/phonegap/phonegap-app-developer/blob/master/.gitignore)
@@ -55,8 +55,7 @@ __my-app/www/__
 Home to your thick-client web app that will be compiled into the hybrid app.
 At the very least, you should have an `index.html` and `config.xml` file.
 
-_Note:_ Apache Cordova has moved the `my-app/www/config.xml` to `my-app/config.xml`, but PhoneGap has not yet adopted this convention. Both approaches are supported
-by Apache Cordova.
+_Note: Apache Cordova has moved the `my-app/www/config.xml` to `my-app/config.xml`, but PhoneGap has not yet adopted this convention. Both approaches are supported both projects._
 
 __my-app/.cordova/__
 
@@ -69,7 +68,7 @@ remove it.
 The PhoneGap Command-line Interface (CLI) is a command-line tool for Windows,
 OS X, and Linux that allows you to create, build, and install PhoneGap apps.
 It's the main tool used to develop PhoneGap applications and can be integrated
-into your own buildchain, such as Grunt, Gulp, Make, Rake, or Ant.
+into your own build-chain, such as Grunt, Gulp, Make, Rake, or Ant.
 
 ## 3. PhoneGap Desktop App
 
@@ -93,4 +92,4 @@ You can read more about the PhoneGap Developer App at http://app.phonegap.com/
 
 ## 5. PhoneGap Build
 
-TODO
+Best thought of as the compiler in the cloud, PhoneGap Build will bundle your web project into installable and code-signed iOS, Android, and Windows Phone projects.
