@@ -1,4 +1,4 @@
-# PhoneGap SDK
+# PhoneGap Framework
 
 > http://phonegap.com/
 
