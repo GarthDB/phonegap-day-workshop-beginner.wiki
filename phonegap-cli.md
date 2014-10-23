@@ -137,3 +137,9 @@ $ cd my-app/
 ```
 
 Congratulations! You've created your first PhoneGap project!
+
+## Report a Bug
+
+Did you find a bug, quirk, or improvement? Please take a moment to submit a brief issue to [phonegap/phonegap-cli/issues](https://github.com/phonegap/phonegap-cli/issues)!
+
+Thanks, you rock!
