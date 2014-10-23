@@ -3,7 +3,7 @@
 1. [What are Hybrid Apps?](hybrid-apps)
 1. [What is PhoneGap?](phonegap)
 1. [What is Cordova?](cordova)
-1. [PhoneGap SDK](phonegap-sdk)
+1. [PhoneGap Framework](phonegap-framework)
 1. [PhoneGap CLI](phonegap-cli)
 1. [PhoneGap Developer App](phonegap-developer-app)
 1. [PhoneGap Desktop App](phonegap-desktop-app)
