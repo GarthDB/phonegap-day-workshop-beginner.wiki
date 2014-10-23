@@ -11,9 +11,9 @@ In order to understand how hybrid apps work and why they can be a good choice fo
 
 ## Table of Contents
 
-- [Native Applications](#native-applications)
-- [Web Applications](#web-applications)
-- [Hybrid Apps](#hybrid-apps)
+1. [Native Applications](#native-applications)
+1. [Web Applications](#web-applications)
+1. [Hybrid Applications](#hybrid-applications)
 
 ## Native Applications
 
