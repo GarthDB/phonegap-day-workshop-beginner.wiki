@@ -24,7 +24,7 @@ For this workshop, we wouldn't be diving deep into the CLI. So, let's start off 
 
 ### OS X
 
-1. [Install node.js](http://nodejs.org).
+1. [Install node.js](http://nodejs.org/download/).
 1. Open _Terminal.app_ or _[iTerm2](http://iterm2.com/)_.
   - _Tip: use Spotlight in find the app._
 1. Install PhoneGap with the following command:
@@ -36,7 +36,7 @@ know who you are. If you aren't sure, then you probably need sudo._
 
 ### Windows
 
-1. [Install node.js](http://nodejs.org).
+1. [Install node.js](http://nodejs.org/download/).
 1. Install Git (I recommend [msysGit](http://msysgit.github.io/))
 1. Open _Command Prompt for node.js_ or _Git Bash_.
 1. Install PhoneGap with the following command:
@@ -45,7 +45,7 @@ know who you are. If you aren't sure, then you probably need sudo._
 
 ### Linux
 
-1. [Install node.js](http://nodejs.org).
+1. [Install node.js](http://nodejs.org/download/).
 1. Open your favourite terminal.
 1. Install PhoneGap with the following command:
 
