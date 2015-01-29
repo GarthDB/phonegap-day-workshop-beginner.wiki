@@ -36,7 +36,7 @@ The plugins that we officially support are:
 
 ## Third-party Plugins
 
-If the official plugins don't cut it, then you can checkout all of our community plugins at [plugins.cordova.io](plugins.cordova.io)!
+If the official plugins don't cut it, then you can checkout all of our community plugins at [plugins.cordova.io](http://plugins.cordova.io)!
 
 ## Install, Remove, and List Plugins
 
