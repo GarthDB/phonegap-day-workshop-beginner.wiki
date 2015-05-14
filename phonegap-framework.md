@@ -111,3 +111,7 @@ You can read more about the PhoneGap Developer App at http://app.phonegap.com/
 Best thought of as the compiler in the cloud, PhoneGap Build will bundle your web project into installable and code-signed iOS, Android, and Windows Phone projects.
 
 <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-build-header.png" height="350px" />
+
+## 6. PhoneGap Enterprise
+
+Similar to [Star Trek's USS Enterprise](http://en.wikipedia.org/wiki/Starship_Enterprise), PhoneGap Enterprise is an massive vehicle that few get to board. It's a component of the [Adobe Marketing Cloud](http://www.adobe.com/ca/marketing-cloud.html) and enables teams to create and package mobile apps using the [Adobe Experience Manager](http://www.adobe.com/ca/marketing-cloud/enterprise-content-management.html).
