@@ -23,4 +23,4 @@ __Michael Brooks__ ([@mwbrooks](http://twitter.com/mwbrooks))
 
 - Core contributor to PhoneGap since 2010.
 - Core contributor to Apache Cordova since 2011.
-- Visiting from Vancouver, Canada.
+- Located in Vancouver, Canada.
