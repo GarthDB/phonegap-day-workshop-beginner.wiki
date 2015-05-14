@@ -9,6 +9,7 @@
 1. [PhoneGap Desktop App](#3-phonegap-desktop-app)
 1. [PhoneGap Developer App](#4-phonegap-developer-app)
 1. [PhoneGap Build](#5-phonegap-build)
+1. [PhoneGap Enterprise](#6-phonegap-enterprise)
 
 While PhoneGap does not have a formal SDK, you can consider the following five
 components to make up the software developer environment.
