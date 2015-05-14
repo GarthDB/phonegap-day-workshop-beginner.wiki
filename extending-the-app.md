@@ -19,3 +19,5 @@ PhoneGap plugins allow you to enhance and extend the functionality of your hybri
 PhoneGap hooks allow you to run custom scripts before and/or after almost any command. This can become a powerful way to extend PhoneGap in ways that it does not yet support, such as moving around artifacts or linking into a continuous integration system.
 
 ## 3. Debugging an App
+
+When something goes wrong, you need to Web Inspector! PhoneGap doesn't reinvent the wheel when it comes to debugging your web app. Instead, it tries its best to support the existing native and web debugging tools, such as those provided by the platform IDEs and Webkit Web Inspector.
