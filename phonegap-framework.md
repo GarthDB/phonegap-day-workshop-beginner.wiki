@@ -11,13 +11,13 @@
 1. [PhoneGap Build](#5-phonegap-build)
 
 While PhoneGap does not have a formal SDK, you can consider the following five
-components to make up the developer environment.
+components to make up the software developer environment.
 
 ## 1. The Project
 
 PhoneGap projects are Apache Cordova projects.
 
-You may be disappointed to hear that, but it's a trust me when I say that's a feature not a bug. In the very beginning, PhoneGap made the decision to consume Apache Cordova, contribute as much as possible back into Apache Cordova, and take on the tasks that Apache Cordova could not.
+You may be disappointed to hear that, but trust me when I say that's a feature not a bug. In the very beginning, PhoneGap made the decision to consume Apache Cordova, contribute as much as possible back into Apache Cordova, and take on the tasks that Apache Cordova could not.
 
 ```
 my-app/             # the project called "My App"
@@ -26,11 +26,12 @@ my-app/             # the project called "My App"
 |____ plugins/      # your installed plugins
 |____ www/          # your web app
 |____ .cordova/     # deprecated configuration directory
+|____ config.xml    # App configuration settings
 ```
 
 __my-app/__
 
-The name of your PhoneGap project. It's usually created from running:
+The name of your PhoneGap project. It's usually created by running:
 
     $ phonegap create my-app
 
@@ -61,15 +62,18 @@ have the plugins installed using this directory as the source.
 __my-app/www/__
 
 Home to your thick-client web app that will be compiled into the hybrid app.
-At the very least, you should have an `index.html` and `config.xml` file.
-
-_Note: Apache Cordova has moved the `my-app/www/config.xml` to `my-app/config.xml`, but PhoneGap has not yet adopted this convention. Both approaches are supported both projects._
+At the very least, you should have an `index.html` in here.
 
 __my-app/.cordova/__
 
 Apache Cordova configuration information is stored in this directory. Apache
 Cordova is starting to phase this directory out and soon PhoneGap will also
 remove it.
+
+__my-app/config.xml__
+
+App configuration information that allows you to customize the packaged native app.
+You can learn more about the [config.xml settings](http://cordova.apache.org/docs/en/5.0.0/config_ref_index.md.html) from the Apache Cordova documentation.
 
 ## 2. PhoneGap CLI
 
