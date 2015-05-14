@@ -8,7 +8,7 @@
 1. [PhoneGap Developer App](phonegap-developer-app)
 1. [PhoneGap Desktop App](phonegap-desktop-app)
 1. [PhoneGap Build](phonegap-build)
+1. [PhoneGap Enterprise](phonegap-enterprise)
 1. [Plugins](plugins)
 1. [Project Hooks](hooks)
 1. [Debugging an App](debugging)
-1. [PhoneGap Enterprise](phonegap-enterprise)
