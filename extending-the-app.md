@@ -16,4 +16,6 @@ PhoneGap plugins allow you to enhance and extend the functionality of your hybri
 
 ## 2. Project Hooks
 
+PhoneGap hooks allow you to run custom scripts before and/or after almost any command. This can become a powerful way to extend PhoneGap in ways that it does not yet support, such as moving around artifacts or linking into a continuous integration system.
+
 ## 3. Debugging an App
