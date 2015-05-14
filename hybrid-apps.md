@@ -27,7 +27,7 @@ __Native applications have their advantages.__
 
 Native applications have their advantages. Since native apps are built with the recommended tools, they can match the standard application look and feel, such as buttons and toolbars. They also perform well because they are written with the native language and compiled into an optimized code.
 
-__Native applications are not without their disadvantages.__
+__Native applications have their disadvantages.__
 
 Native applications are not without their disadvantages. For developers, it's time consuming to learn each platform environment: SDK, tooling, and languages. When a developer needs to create the same app on multiple platforms, they must learn each platform environment before recreating the same app. Few people enjoy doing the same thing three times!
 
