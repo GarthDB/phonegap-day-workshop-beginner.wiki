@@ -1,6 +1,13 @@
 # Exercises
 
-#### 1. Open your computer's terminal or command-prompt.
+#### 1. Node.js - Install node.js
+
+Head on over to the [node.js homepage](https://nodejs.org/) and install Node.js for your operating system.
+
+Easy!
+
+
+#### 1. Open your computer's Terminal or Command Prompt.
 
 __OS X__
 
@@ -14,15 +21,27 @@ On OS X, you can open the _Terminal_ by searching for _Terminal.app_ in _Spotlig
 
 __Windows__
 
-On Windows, your _Command Prompt_ is the command-line environment used to access PhoneGap's most powerful tool - the PhoneGap CLI.
+On Windows, your _Command Prompt_ is the command-line environment used to access PhoneGap's most powerful tool - the PhoneGap CLI. Unfortunately, Windows is a little confusing because it often has _multiple_ Command Prompt environments, such as _Command Prompt_, _VS2012 for Command Prompt_, and _Node.js for Command Prompt_, and _Git Bash_.
 
-You can open the _Command Prompt_ by searching for
+We want to access Node.js, so we will want to open either _Node.js for Command Prompt_ or _Git Bash_:
+
+1. Press the _Start Menu_ button in the bottom-left corner.
+1. Find _Node.js for Command Prompt_ or _Git Bash_
 
 __Linux__
 
 On Linux, opening your terminal is different based on your distribution. I imagine if you're running Linux, you know all about your terminal already!
 
-#### 1. Node.js - Install node.js
+#### 1. Check that your Node.js version is above 0.12.0.
+
+You will want to have a version `>= 0.12.0`.
+
+In your _Terminal_ or _Command Prompt_ type:
+
+```bash
+node --version
+v0.12.0
+```
 
 #### 1. Git - Install git
 
