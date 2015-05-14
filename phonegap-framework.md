@@ -86,9 +86,7 @@ into your own build-chain, such as Grunt, Gulp, Make, Rake, or Ant.
 
 ## 3. PhoneGap Desktop App
 
-Everyone does not love the command-line. The PhoneGap Desktop App (or often
-called PhoneGap GUI) is a graphical user interface version of the PhoneGap
-CLI.
+Everyone does not love the command-line. The PhoneGap Desktop App is a graphical user interface version of the PhoneGap CLI.
 
 That sounds great and all, but it's a young project that is still in pre-release.
 You can expect bugs, lacking features, and more bugs. Regardless, it's a nice
