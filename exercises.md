@@ -16,6 +16,8 @@ __Windows__
 
 On Windows, your _Command Prompt_ is the command-line environment used to access PhoneGap's most powerful tool - the PhoneGap CLI.
 
+You can open the _Command Prompt_ by searching for
+
 __Linux__
 
 On Linux, opening your terminal is different based on your distribution. I imagine if you're running Linux, you know all about your terminal already!
