@@ -29,7 +29,7 @@ Native applications have their advantages. Since native apps are built with the 
 
 __Native applications have their disadvantages.__
 
-Native applications are not without their disadvantages. For developers, it's time consuming to learn each platform environment: SDK, tooling, and languages. When a developer needs to create the same app on multiple platforms, they must learn each platform environment before recreating the same app. Few people enjoy doing the same thing three times!
+Native applications are not without their disadvantages. For developers, it's time consuming to learn each platform environment: SDK, tooling, and languages. When a developer needs to create the same app on multiple platforms, they must learn each platform environment before recreating the same app. Few people enjoy doing the same thing two or more times!
 
 ## Web Applications
 
