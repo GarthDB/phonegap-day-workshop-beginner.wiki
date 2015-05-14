@@ -12,6 +12,8 @@ Every good project eventually grows up. As you develop your mobile app, you'll q
 
 ## 1. Plugins
 
+PhoneGap plugins allow you to enhance and extend the functionality of your hybrid app. For example, you could add accelerometer, camera, file, or push notification support using plugins.
+
 ## 2. Project Hooks
 
 ## 3. Debugging an App
