@@ -1,0 +1,17 @@
+# Extending the App
+
+> Extending functionality, build-chain, and debugging the errors.
+
+## Table of Contents
+
+1. [Plugins](#1-plugins)
+1. [Project Hooks](#2-project-hooks)
+1. [Debugging an App](#3-debugging-an-app)
+
+Every good project eventually grows up. As you develop your mobile app, you'll quickly realize that you want additional native functionality, optimizations in your build-chain, and a way to figure out where something went wrong.
+
+## 1. Plugins
+
+## 2. Project Hooks
+
+## 3. Debugging an App
