@@ -43,7 +43,7 @@ __Web applications have their advantages.__
 
 Web applications have their own advantages. Most developers understand web technologies and can write web apps, so there is low learning curve. Additionally, web applications work on all platforms, regardless of whether you are accessing it from Windows, OS X, Linux, mobile, or a tablet.
 
-__Web applications are not without disadvantages.__
+__Web applications have their disadvantages.__
 
 Web applications are not without their own disadvantages. They do not perform as well, since they run within a browser, rather than compiled for the native platform. Additionally, they lack rich functionality because the web is a limited environment. On the web, you typically cannot access the file system, camera, or push notifications, although some of this is changing.
 
