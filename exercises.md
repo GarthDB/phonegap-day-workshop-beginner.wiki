@@ -1,11 +1,5 @@
 # Exercises
 
-#### 1. Node.js - Install node.js
-
-Head on over to the [node.js homepage](https://nodejs.org/) and install Node.js for your operating system.
-
-Easy!
-
 #### 1. Open your computer's Terminal or Command Prompt.
 
 __OS X__
