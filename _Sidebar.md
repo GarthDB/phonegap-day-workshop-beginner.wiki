@@ -21,7 +21,7 @@
   - [Install the PhoneGap CLI](exercise-install-phonegap-cli)
   - [Install the PhoneGap Desktop App](exercise-install-phonegap-desktop)
   - [Install the PhoneGap Developer App](exercise-install-phonegap-developer)
-  - [Create your first PhoneGap App](exercise-create-app)
+  - [Create an app](exercise-create-app)
   - [Preview your app](exercise-preview-app)
   - [Make an update](exercise-update-app)
   - [Add a plugin](exercise-add-plugin)
