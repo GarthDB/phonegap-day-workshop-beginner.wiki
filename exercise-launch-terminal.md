@@ -35,6 +35,8 @@ Launch your _Command Prompt_ by:
 1. Press the _Start Menu_ button in the bottom-left corner.
 1. Open _Node.js for Command Prompt_ or _Git Bash_
 
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/command-prompt-blank.png" height="350px" />
+
 ## Launching your Terminal on Linux
 
 On Linux, opening your terminal is different based on your distribution. I imagine if you're running Linux, you know all about your terminal already!
