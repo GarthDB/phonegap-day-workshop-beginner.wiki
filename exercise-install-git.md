@@ -1,6 +1,12 @@
 # Exercise: Install Git
 
-Let's kick things off by installing Git version control.
+## Overview
+
+Git is used to fetch project templates and plugins, so it is a mandatory dependency for all Cordova projects, include PhoneGap apps.
+
+## Install
+
+Lucky for you, Github's got your back when it comes to installing and configuring Git!
 
 1. Go to [Github's Setup Guide](https://help.github.com/articles/set-up-git/)
 2. Follow their instructions to configure Git.
