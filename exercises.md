@@ -67,3 +67,17 @@ v0.12.0
 #### 1. Debug - Debug the PhoneGap App
 
 #### 1. Now Preview App with Desktop (or CLI)
+
+1. Install Git ([learn more](#exercise-install-git))
+1. Install Node.js ([learn more](#exercise-install-node))
+1. Launch your Terminal ([learn more](#exercise-launch-terminal))
+1. Verify correct versions of Git and Node.js ([learn more](#exercise-verify-dependencies))
+1. Install the PhoneGap CLI ([learn more](#exercise-install-phonegap-cli))
+1. Install the PhoneGap Desktop App ([learn more](#exercise-install-phonegap-desktop))
+1. Install the PhoneGap Developer App ([learn more](#exercise-install-phonegap-developer))
+1. Create your first PhoneGap App ([learn more](#exercise-create-app))
+1. Preview your PhoneGap App ([learn more](#exercise-preview-app))
+1. Make an update to your PhoneGap App ([learn more](#exercise-update-app))
+1. Add a plugin from your PhoneGap App ([learn more](#exercise-add-plugin))
+1. Setup simple debugging for your PhoneGap App ([learn more](#exercise-debugging))
+1. Now repeat for the Desktop App (or CLI) ([learn more](#exercise-repeat))
