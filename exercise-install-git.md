@@ -1,5 +1,14 @@
 # Exercise: Install Git
 
-Head on over to [Official Git Download Page](http://git-scm.com/downloads) and install Git!
+Let's kick things off by installing Git version control.
+ 
+1. Go to the [Official Git Download Page](http://git-scm.com/downloads)
+1. Download and install Git!
 
-I recommend even Windows users to install the official Git client, because it offers a _Command Prompt_. Since a lot of PhoneGap's documentation expects the _Command Prompt_, this will make your life easier. However, feel free to install the [Github Windows Client](https://help.github.com/articles/set-up-git/) as well, since it's pretty awesome.
+### Github (optional)
+
+This is a good opportunity to properly configure Git to work with Github. This is not required for the PhoneGap setup, so feel free to skip it if you aren't interested.
+
+1. Go to [Github's Setup Guide](https://help.github.com/articles/set-up-git/)
+2. Follow their instructions to configure Git.
+  - Windows users can skip their recommendation to install the Github Windows client, unless you want to use it.
