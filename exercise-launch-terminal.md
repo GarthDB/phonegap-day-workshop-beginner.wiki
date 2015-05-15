@@ -4,8 +4,6 @@
 
 The Terminal. Loved by some. Dreaded by others. Regardless, the most important PhoneGap tools are written for the command-line and you will want to be setup to use them!
 
-<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-cli.png" height="350px" />
-
 ## Launching your Terminal on OS X
 
 On OS X, you can open the _Terminal_ from the _Applications/_ folder:
