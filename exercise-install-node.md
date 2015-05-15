@@ -1,5 +1,8 @@
 # Exercise: Install Node.js
 
-Head on over to the [node.js homepage](https://nodejs.org/) and install Node.js for your operating system.
+This is a super easy one.
+
+1. Go to the [node.js homepage](https://nodejs.org/)
+1. Install Node.js for your operating system.
 
 Easy!
