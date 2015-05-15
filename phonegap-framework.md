@@ -116,3 +116,5 @@ Best thought of as the compiler in the cloud, PhoneGap Build will bundle your we
 ## 6. PhoneGap Enterprise
 
 Similar to [Star Trek's USS Enterprise](http://en.wikipedia.org/wiki/Starship_Enterprise), PhoneGap Enterprise is an massive vehicle that few get to board. It's a component of the [Adobe Marketing Cloud](http://www.adobe.com/ca/marketing-cloud.html) and enables teams to create and package mobile apps using the [Adobe Experience Manager](http://www.adobe.com/ca/marketing-cloud/enterprise-content-management.html).
+
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/adobe-marketing-cloud.png" height="350px" />
