@@ -3,7 +3,7 @@
 1. [Install Git](exercise-install-git)
 1. [Install Node.js](exercise-install-node)
 1. [Launch your Terminal](exercise-launch-terminal)
-1. [Verify correct versions of Git and Node.js](exercise-verify-dependencies)
+1. [Verify the dependencies](exercise-verify-dependencies)
 1. [Install the PhoneGap CLI](exercise-install-phonegap-cli)
 1. [Install the PhoneGap Desktop App](exercise-install-phonegap-desktop)
 1. [Install the PhoneGap Developer App](exercise-install-phonegap-developer)
