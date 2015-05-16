@@ -21,18 +21,19 @@ Please keep in mind that this is a pre-release. If you experience issues, we'd g
 
 Download the [latest release](https://github.com/hermwong/phonegap-gui/releases):
 
-- [PhoneGap Desktop for OS X 0.0.10](https://github.com/hermwong/phonegap-gui/releases/download/0.0.10/PhoneGap-Developer-Desktop-0.0.10-mac.zip)
-- [PhoneGap Desktop for Windows 0.0.10](https://github.com/hermwong/phonegap-gui/releases/download/0.0.10/PhoneGap-Developer-Desktop-0.0.10-win.zip)
+- [PhoneGap Desktop for OS X 0.1.5](https://github.com/phonegap/phonegap-app-desktop/releases/download/0.1.5/PhoneGapDesktop.dmg)
+- [PhoneGap Desktop for Windows 0.1.5](https://github.com/phonegap/phonegap-app-desktop/releases/download/0.1.5/PhoneGapSetup.exe)
 
 _Unfortunately, there is no Linux build although it is possible. If you're up to it, you could clone the project and get it up and running!_
 
 ### 2. Install
 
-1. Extract the download.
-2. Install the application on OS X.
-  - drag & drop _PhoneGap.app_ to your _Applications_ folder.
-3. Install the application on Windows.
-  - move _PhoneGap.exe_ anywhere you want.
+1. Double-click the installer.
+2. Follow the directions
+
+<img src="http://phonegap.com/uploads/blog/2015-03/installer.png" height="350px" />
+
+_Note: OS X users who receive a security error can update their security preferences under `System Preference > Security & Privacy > Allow apps downloaded from: Anywhere`._
 
 ## Usage
 
