@@ -2,7 +2,7 @@
 
 ## Install
 
-The full instructions are on the [PhoneGap CLI section](phonegap-cli#install).
+Follow the _Install_ section of the [PhoneGap CLI guide](phonegap-cli#install).
 
 ## Verify
 
