@@ -5,6 +5,7 @@
 ## Table of Contents
 
 1. [Overview](#overview)
+1. [Install](#install)
 1. [Usage](#usage)
 1. [Report an Issue](#report-an-issue)
 
@@ -14,7 +15,7 @@ The _PhoneGap Desktop App_ is a pre-release of our upcoming OS X and Windows app
 
 Please keep in mind that this is a pre-release. If you experience issues, we'd greatly appreciate a short and sweet [bug report](#report-an-issue).
 
-## Usage
+## Install
 
 ### 1. Download
 
@@ -33,13 +34,15 @@ _Unfortunately, there is no Linux build although it is possible. If you're up to
 3. Install the application on Windows.
   - move _PhoneGap.exe_ anywhere you want.
 
-### 3. Open the PhoneGap Desktop App
+## Usage
+
+### 1. Open the PhoneGap Desktop App
 
 You can now open the application from where you installed it.
 
 <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-1.png" height="350px" />
 
-### 5. Open phonegap-app-pgday
+### 2. Open phonegap-app-pgday
 
 1. Click the `+` on the right-panel.
 2. Select _Add existing PhoneGap project..._
@@ -48,7 +51,7 @@ You can now open the application from where you installed it.
 
 <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-2.png" height="350px" /> <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-gui-3.png" height="350px" />
 
-### 6. Start the Server
+### 3. Start the Server
 
 The server should start by default. You'll know because the bottom of the app has a green banner with your IP address.
 
@@ -56,14 +59,14 @@ The server should start by default. You'll know because the bottom of the app ha
 
 If the server has not started, click the arrow (`>`) to the right of your app's name.
 
-### 7. Pairing with the PhoneGap Developer App
+### 4. Pairing with the PhoneGap Developer App
 
 - Get your device out.
 - Open the _PhoneGap_ app.
 - Pair your _PhoneGap Developer App_ with the _PhoneGap Desktop App_.
 - And preview the app! You can type `b` in the search to filter the people.
 
-### 8. Get to Work
+### 5. Get to Work
 
 You can now go back to the edit and reload workflow that we learned about in the [PhoneGap Developer App](phonegap-developer-app) section.
 
