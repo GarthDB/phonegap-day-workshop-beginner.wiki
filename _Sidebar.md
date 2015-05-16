@@ -26,4 +26,4 @@
   - [Make an update](exercise-update-app)
   - [Use a plugin](exercise-use-plugin)
   - [Setup debugging](exercise-debugging)
-  - [Repeat for the Desktop](exercise-repeat)
+  - [Rinse and Repeat](exercise-repeat)
