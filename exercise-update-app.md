@@ -6,4 +6,4 @@ Checkout the _Try it out_ section of the [PhoneGap Developer App guide](phonegap
 
 ## Developer using the Desktop App
 
-Checkout the _Usage_ section of the [PhoneGap Desktop guide](phonegap-desktop-app#usage).
+Checkout the _Get to work_ section of the [PhoneGap Desktop guide](phonegap-desktop-app#5-get-to-work).
