@@ -13,4 +13,4 @@ Once you've completed the above install, we can verify that the latest version:
 1. Select _About_
   - The version should be `0.1.5` or higher.
 
-<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-desktop-app-version.png" height="350px" />
+<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-desktop-app-version.png" height="550px" />
