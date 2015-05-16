@@ -7,5 +7,3 @@ Follow the _Install_ section of the [PhoneGap Developer App guide](phonegap-deve
 ## Verify
 
 Honestly, there is not very much to verify. Try opening the app on your mobile device. If it opens, you're ready!
-
-<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-desktop-app-version.png" height="550px" />
