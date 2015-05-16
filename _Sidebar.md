@@ -24,6 +24,6 @@
   - [Create an app](exercise-create-app)
   - [Preview your app](exercise-preview-app)
   - [Make an update](exercise-update-app)
-  - [Add a plugin](exercise-add-plugin)
+  - [Use a plugin](exercise-use-plugin)
   - [Setup debugging](exercise-debugging)
   - [Repeat for the Desktop](exercise-repeat)
