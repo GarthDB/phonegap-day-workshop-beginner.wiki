@@ -131,7 +131,7 @@ The only help that help doesn't provide is about help. Yep.
 ### 2. Create a Project
 
 1. Type `$ phonegap help` to find the command to create a project.
-  - _You'll notice that `$ phonegap create` is the command.
+  - You'll notice that `$ phonegap create` is the command.
 1. Type `$ phonegap help create` to learn how to create a project.
 1. Type `$ phonegap create my-app` to create a new project called _My App_.
 1. Type `$ cd my-app/` to change into that app's directory.
