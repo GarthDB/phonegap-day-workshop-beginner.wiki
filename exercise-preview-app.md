@@ -2,7 +2,7 @@
 
 ## Preview using the CLI
 
-Checkout the _Usage_ section of the [PhoneGap CLI guide](phonegap-cli#usage).
+Checkout the _Usage_ section of the [PhoneGap Developer App guide](phonegap-developer-app#usage).
 
 ## Preview using the Desktop App
 
