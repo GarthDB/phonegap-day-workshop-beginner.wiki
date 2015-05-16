@@ -2,7 +2,7 @@
 
 ## Create using the CLI
 
-Follow the _Install_ section of the [PhoneGap Developer App guide](phonegap-developer-app#install).
+Checkout the _Usage_ section of the [PhoneGap CLI guide](phonegap-cli#usage).
 
 ## Create using the Desktop App
 
