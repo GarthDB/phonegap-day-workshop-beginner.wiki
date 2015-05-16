@@ -1,0 +1,1 @@
+https://github.com/mwbrooks/phonegap-day-workshop-beginner/wiki/debugging#weinre
