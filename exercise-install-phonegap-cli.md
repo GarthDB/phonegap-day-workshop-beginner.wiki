@@ -6,7 +6,7 @@ The full instructions are on the [PhoneGap CLI section](phonegap-cli).
 
 ## Verify
 
-Now let's verify that the latest version is available:
+Once you've followed through the above install instructions, we can verify that the latest version is installed:
 
 1. Open your _Terminal_ (_Node.js for Command Prompt_ on Windows)
 1. Type: `phonegap --version`
