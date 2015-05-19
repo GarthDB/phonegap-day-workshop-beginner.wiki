@@ -25,13 +25,13 @@ The good ol'fallback in a node library called Weinre. It's a limited implementat
 
 1. Run Weinre:
 
-        # replace x.x.x.x with your ip address
         $ weinre --boundHost x.x.x.x
+        # replace x.x.x.x with your ip address
 
 1. Add the following script to `www/index.html`:
 
-        # replace x.x.x.x with your ip address
         <script src="http://x.x.x.x:8080/target/target-script-min.js#anonymous"></script>
+        # replace x.x.x.x with your ip address
 
 1. Serve and pair the app with the _PhoneGap Developer App_.
 1. Open your browser to http://x.x.x.x:8080/client/#anonymous where `x.x.x.x` is your ip address
