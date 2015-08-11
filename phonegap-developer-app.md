@@ -90,8 +90,8 @@ will instantly update with the latest changes.
 
 You can navigate with two hidden gestures:
 
-- _Three-finger_ tap the screen to force an update.
-- _Four-finger_ tap the screen to navigate back to the home screen.
+- _Three-finger_ tap the screen to navigate back to the home screen.
+- _Four-finger_ tap the screen to force an update.
 
 ## Try it out
 
