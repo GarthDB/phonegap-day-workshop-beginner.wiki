@@ -1,4 +1,4 @@
-# Exercise: Use an Plugin
+# Exercise: Use a Plugin
 
 ## Overview
 
