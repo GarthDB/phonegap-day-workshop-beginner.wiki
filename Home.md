@@ -19,10 +19,9 @@
 
 ## Your Tour Guide
 
-<img src="http://static.michaelbrooks.ca/phonegap-workshop/mwbrooks-polaroid-2.png" height="200px" />
+<img src="https://pbs.twimg.com/profile_images/679714522848825344/B7s8lann.jpg" height="200px" />
 
-__Michael Brooks__ ([@mwbrooks](http://twitter.com/mwbrooks))
+__Garth Braithwaite__ ([@garthdb](http://twitter.com/garthdb))
 
-- Core contributor to PhoneGap since 2010.
-- Core contributor to Apache Cordova since 2011.
-- Located in Vancouver, Canada.
+- At Adobe since 2011, on the PhoneGap team since 2014.
+- Located in Idaho.
