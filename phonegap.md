@@ -2,7 +2,7 @@
 
 > PhoneGap is a hybrid app on steroids.
 
-<img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap.png" height="200px" />
+<img src="https://raw.githubusercontent.com/wiki/GarthDB/phonegap-day-workshop-beginner/PhoneGap-Stacked-Black.png" height="200px" />
 
 ## Table of Contents
 
