@@ -1,6 +1,6 @@
 # PhoneGap CLI
 
-> http://github.com/phonegap/phonegap-cli
+> http://docs.phonegap.com/getting-started/1-install-phonegap/cli/
 
 ## Table of Contents
 
