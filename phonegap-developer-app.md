@@ -1,6 +1,6 @@
 # PhoneGap Developer App
 
-> http://app.phonegap.com/
+> http://docs.phonegap.com/getting-started/2-install-mobile-app/
 
 <img src="http://static.michaelbrooks.ca/phonegap-workshop/phonegap-developer-app.png" height="350px" />
 
