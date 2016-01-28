@@ -24,7 +24,7 @@ In this quick exercise, we will access the vibration plugin. You can use the Pho
     ```
 1. When the `deviceready` event fires, then PhoneGap is ready to access native plugins.
 1. Let's call the [vibration plugin](https://github.com/apache/cordova-plugin-vibration#vibrate-recommended) once the device is ready:
-1. Locate lines 31 - 37:
+1. Locate lines 31 - 41:
 
     ```javascript
 31 // deviceready Event Handler
@@ -37,7 +37,7 @@ In this quick exercise, we will access the vibration plugin. You can use the Pho
 38     deviceReadyDiv.addEventListener('click', function(e) {
 39         console.log(navigator.vibrate(300));
 40     }, false);
-38 },
+41 },
     ```
 1. Save file and wait for the _PhoneGap Developer App_ to reload.
 1. _Vbrrrrrrr_ The device should have vibrated!
