@@ -33,7 +33,10 @@ In this quick exercise, we will access the vibration plugin. You can use the Pho
 34 // function, we must explicitly call 'app.receivedEvent(...);'
 35 onDeviceReady: function() {
 36     app.receivedEvent('deviceready');
-37     navigator.vibrate(3000); // vibrate for 3 seconds
+37     var deviceReadyDiv = document.getElementById('deviceready');
+38     deviceReadyDiv.addEventListener('click', function(e) {
+39         console.log(navigator.vibrate(300));
+40     }, false);
 38 },
     ```
 1. Save file and wait for the _PhoneGap Developer App_ to reload.
